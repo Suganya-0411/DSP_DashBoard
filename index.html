@@ -4,14 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DSP Lab | Home</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Frontend/style.css">
 </head>
 <body>
 
     <!-- Header -->
     <header class="header">
         <a href="index.html" class="header-logo">
-            <img src="ritLogo.jpg" alt="RIT Logo">
+            <img src="Frontend/ritLogo.jpg" alt="RIT Logo">
             <span style="font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 1.4rem; letter-spacing: -0.02em; color: #fff;">DSP <span style="color: var(--accent-color)">LAB</span></span>
         </a>
     </header>
@@ -25,11 +25,11 @@
         </a>
         
         <div class="sidebar-label">Simulation</div>
-        <a href="auto_corelation.html" class="sidebar-item">
+        <a href="Frontend/auto_corelation.html" class="sidebar-item">
             <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
             <span>Auto Correlation</span>
         </a>
-        <a href="cross_corelation.html" class="sidebar-item">
+        <a href="Frontend/cross_corelation.html" class="sidebar-item">
             <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z"></path></svg>
             <span>Cross Correlation</span>
         </a>
@@ -54,13 +54,13 @@
         </div>
     </main>
 
-    <script src="experiments_data.js"></script>
+    <script src="Frontend/experiments_data.js"></script>
     <script>
         const grid = document.getElementById('selector-grid');
         for (let i = 1; i <= 8; i++) {
             const btn = document.createElement('a');
             btn.className = 'exp-num-btn';
-            btn.href = `experiment_detail.html?id=${i}`;
+            btn.href = `Frontend/experiment_detail.html?id=${i}`;
             // Use 0 prefixed numbers
             const num = i.toString().padStart(2, '0');
             btn.innerHTML = `${num}<span>EXP ${i}</span>`;
